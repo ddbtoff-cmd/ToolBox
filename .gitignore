@@ -1,22 +1,8 @@
-﻿# Dependencies
-node_modules/
-.pnp/
-.pnp.js
-
-# Build outputs
+﻿node_modules/
 dist/
-build/
 target/
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
+.env
+.env.local
+*.log
 .DS_Store
 Thumbs.db
-
-# Tauri specific (optional, but good practice to ignore build artifacts)
-src-tauri/target/
