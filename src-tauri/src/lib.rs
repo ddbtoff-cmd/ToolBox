@@ -392,7 +392,6 @@ fn load_text_file(app: tauri::AppHandle) -> Result<Option<String>, String> {
 pub fn run() {
     append_log("=== ToolBox запущен ===");
     tauri::Builder::default()
-        .plugin(tauri_plugin_shell::init())
         .plugin(tauri_plugin_dialog::init())
         .invoke_handler(tauri::generate_handler![
             load_manifest, save_manifest, launch_executable, launch_executable_as_admin,

@@ -5,17 +5,6 @@
   "windows": ["main"],
   "permissions": [
     "core:default",
-    "shell:allow-open",
-    {
-      "identifier": "shell:allow-execute",
-      "allow": [
-        {
-          "name": "launch-exe",
-          "cmd": "*",
-          "args": true,
-          "sidecar": false
-        }
-      ]
-    }
+    "dialog:default"
   ]
 }
